@@ -1,0 +1,1 @@
+The XCOM restful API is only one part of the greater XCOM ecosystem. The [xcom-client repo](https://github.com/peacefulcraft-network/XCOM) contains the CraftBukkit implementation and provides an API for integrating with Bukkit plugins.
